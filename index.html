@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>月球柴犬派對 🐕🚀</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(to bottom, #0a0a2a, #1a1a4a, #000);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      color: white;
+      overflow: hidden;
+      position: relative;
+    }
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+        radial-gradient(1px 1px at 90px 40px, white, transparent),
+        radial-gradient(2px 2px at 160px 120px, rgba(255,255,255,0.9), transparent),
+        radial-gradient(1px 1px at 230px 80px, white, transparent),
+        radial-gradient(2px 2px at 300px 150px, rgba(255,255,255,0.7), transparent),
+        radial-gradient(1px 1px at 350px 50px, white, transparent),
+        radial-gradient(2px 2px at 420px 180px, white, transparent);
+      background-repeat: repeat;
+      background-size: 500px 300px;
+      animation: twinkle 4s ease-in-out infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.8; }
+      50% { opacity: 1; }
+    }
+    .moon {
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle at 35% 35%, #f5f5dc, #e8d5a3, #c9b37c);
+      border-radius: 50%;
+      position: relative;
+      box-shadow: 0 0 60px rgba(255, 255, 200, 0.4),
+                  inset -30px -20px 50px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .crater {
+      position: absolute;
+      background: rgba(0,0,0,0.15);
+      border-radius: 50%;
+    }
+    .crater1 { width: 40px; height: 40px; top: 50px; left: 60px; }
+    .crater2 { width: 25px; height: 25px; top: 120px; right: 50px; }
+    .crater3 { width: 35px; height: 35px; bottom: 60px; left: 80px; }
+    .shiba {
+      font-size: 90px;
+      animation: dance 0.6s ease-in-out infinite alternate;
+      filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+      z-index: 10;
+    }
+    @keyframes dance {
+      from { transform: translateY(0) rotate(-8deg) scale(1); }
+      to   { transform: translateY(-25px) rotate(8deg) scale(1.05); }
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      text-shadow: 0 0 20px rgba(255,200,100,0.6);
+    }
+    p {
+      opacity: 0.85;
+      font-size: 1.1rem;
+    }
+    .earth {
+      position: absolute;
+      bottom: 40px;
+      right: 40px;
+      font-size: 50px;
+      opacity: 0.7;
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.85rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+  
+  <h1>月球柴犬派對</h1>
+  <p>一隻開心跳舞的太空柴犬 🐕✨</p>
+  
+  <div class="moon">
+    <div class="crater crater1"></div>
+    <div class="crater crater2"></div>
+    <div class="crater crater3"></div>
+    <div class="shiba">🐕‍🦺</div>
+  </div>
+  
+  <div class="earth">🌍</div>
+  
+  <div class="footer">Made by Grok × GitHub · 隨便玩玩</div>
+</body>
+</html>
